@@ -3,4 +3,4 @@
 
 **A medida que se termine el proyecto y se agreguen cosas aparecerán dentro de la wiki.**
 
-<img width="2548" height="2732" alt="ESCUDOvec" src="https://github.com/user-attachments/assets/530bc8cb-ab5f-45cf-97bf-718ac833593f" />
+<img width="637" height="683" alt="ESCUDOvec" src="https://github.com/user-attachments/assets/530bc8cb-ab5f-45cf-97bf-718ac833593f" />
